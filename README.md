@@ -1,6 +1,6 @@
 # infra-drift-demo
 
-A deliberately outdated repo used to test InfraDriftAgent. Do not use as a template.
+A deliberately outdated repo used to test InfraDriftAgent. 
 
 ## Planted problems (what the agent should fix)
 
